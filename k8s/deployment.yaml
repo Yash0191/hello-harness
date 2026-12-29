@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: hello-harness
-          image: <+artifacts.primary.image>
+          image: <+primary.artifact.image>
           ports:
             - containerPort: 3000
 ---
