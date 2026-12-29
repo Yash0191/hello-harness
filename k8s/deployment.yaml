@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: hello-harness
-          image: <+artifact.image>
+          image: harnessdemoregistry123.azurecr.io/hello-harness:8
           ports:
             - containerPort: 3000
 ---
